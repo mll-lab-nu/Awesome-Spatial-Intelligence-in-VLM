@@ -36,6 +36,7 @@ social network, flow chart, mind map). It's also important for LLM or VLM to bui
 ### Visual-based methods
 | Title                                                        |                        Introduction                         |    Date    |                             Code                             |
 | :----------------------------------------------------------- | :---------------------------------------------------------: | :--------: | :----------------------------------------------------------: |
+| <br/>[Spatial Harness: Grounding Spatial Reasoning in Executable World States with Physics Engines](https://arxiv.org/abs/2611.11344) | <img width="700" alt="image" src="imgs/SpatialHarness.png"> | 2026-11 | [Github](https://github.com/tmlr-group/Spatial-Harness) |
 | <br/>[Planning with the Views](https://arxiv.org/abs/2605.29563) | <img width="700" alt="image" src="imgs/ViewAgent.png">| 2026-05 | [Github](https://viewagent.github.io/) |
 | <br/>[RoboTracer: Mastering Spatial Trace with Reasoning in Vision-Language Models for Robotics](https://arxiv.org/pdf/2512.13660) | <img width="700" alt="image" src="imgs/Robotracer.png">| 2025-12 | [Github](https://github.com/Zhoues/RoboTracer) |
 | <br/>[N3D-VLM: Native 3D Grounding Enables Accurate Spatial Reasoning in Vision-Language Models](https://arxiv.org/html/2512.16561v1) | <img width="700" alt="image" src="imgs/N3D.png">| 2025-12 | [Github](https://n3d-vlm.github.io/) |
